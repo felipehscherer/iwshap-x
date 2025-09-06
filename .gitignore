@@ -1,0 +1,3 @@
+############ ignorar os arquivos referentes ao docker
+
+*.sh
